@@ -19,9 +19,9 @@ The `package.json` file defines the project metadata, dependencies, build script
   - Points to the compiled JavaScript file in the `dist/` directory
 
 ### Engine Requirements
-- **engines**: `{ "node": ">=20.0.0" }`
+- **engines**: `{ "node": ">=22.0.0" }`
   - Specifies minimum Node.js version required
-  - Node 20+ is required for modern ES module features and APIs
+  - Node 22+ is required for modern ES module features and APIs
 
 ### Scripts
 - **build**: `"tsc && npm run copy-prompts"`
