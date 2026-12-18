@@ -269,7 +269,7 @@ The tests live in `test/` and cover:
 
 ### Continuous Integration
 
-[GitHub Actions](.github/workflows/ci.yml) runs install, typecheck, build and tests on every push to `main` and on every pull request, on Node.js 20 and 22.
+[GitHub Actions](.github/workflows/ci.yml) runs install, typecheck, build and tests on every push to `main` and on every pull request, on Node.js 22 and 24.
 
 ### Project Structure
 

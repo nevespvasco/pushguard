@@ -11,7 +11,7 @@ The `tsconfig.json` file configures the TypeScript compiler for the PushGuard pr
 #### Target and Module
 - **target**: `"ES2022"`
   - Compiles to ECMAScript 2022 syntax
-  - Ensures compatibility with Node.js 20+ features
+  - Ensures compatibility with Node.js 22+ features
 - **module**: `"ESNext"`
   - Uses the latest ES module system
   - Supports `import/export` syntax
